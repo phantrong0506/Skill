@@ -68,3 +68,4 @@
   - Văn bản Đảng: `Chi bo CAX An Hoa - [loại văn bản] [trích yếu].docx`.
 - Không ghi đè file gốc. File đang mở trong Word thì báo người dùng đóng, không tự tắt Word.
 - Kiểm tra file sau khi xuất (đặc biệt kiểm tra lại các thông số lề trang, Single, giãn đoạn 6pt/0pt). Báo kết quả bằng tiếng Việt: loại thể thức đã áp dụng (Hành chính hay Đảng), file đã tạo, các ô `[CẦN BỔ SUNG]` còn lại, những điểm lệch so với yêu cầu cấp trên.
+- - **Quy tắc in đậm:** Phần `Kính gửi:` (kể cả chữ "Kính gửi:" và tên đơn vị/cá nhân nhận) trình bày chữ đứng, **không in đậm**. Chỉ in đậm các tiêu đề, mục lục (ví dụ: I., II., 1., 2., tên loại văn bản, tên cơ quan ban hành, quốc hiệu, tiêu ngữ, khối ký).
