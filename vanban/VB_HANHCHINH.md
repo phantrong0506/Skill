@@ -29,9 +29,10 @@
   - Khoảng cách giữa hàng cách hàng trong một đoạn văn bản: Chế độ **Single** (1.0).
   - Khoảng cách đoạn cách đoạn (nội dung chính): **6pt** (Before 0pt, After 6pt).
   - Đối với phần **tiêu đề, quốc hiệu - tiêu ngữ, và phần nơi nhận**: Khoảng cách đoạn là **0pt** (Before 0pt, After 0pt, Line spacing: Single).
+- **Quy tắc chống từ đơn cuối đoạn:** Dòng cuối cùng ở các đoạn văn bản **không được để 1 từ lẻ**. Phải xử lý thu gọn lên dòng trên (điều chỉnh độ giãn ký tự/câu chữ hợp lý) hoặc đảm bảo dòng cuối cùng có **ít nhất 02 từ**.
 - **Quy tắc in đậm:**
   - Phần `Kính gửi:` (kể cả chữ "Kính gửi:" và tên đơn vị/cá nhân nhận) trình bày chữ đứng, **không in đậm**.
-  - Chỉ in đậm các tiêu đề, mục lục (ví dụ: I., II., 1., 2., tên loại văn bản, tên cơ quan ban hành, quốc hiệu, tiêu ngữ, khối ký).
+  - Tiêu đề / mục lục đứng rời thành một dòng riêng: **in đậm cả dòng**. Đoạn văn bản gắn liền ngay sau số mục lục (`1.`, `2.`, `3.`): **chỉ in đậm số mục lục**, phần nội dung chữ đứng không in đậm.
 - **Đầu văn bản:**
   - Góc trái: `CÔNG AN TỈNH GIA LAI` / **`CÔNG AN XÃ AN HÒA`** (in đậm, có gạch chân dưới chân tên cơ quan ban hành).
   - Góc phải: Quốc hiệu **`CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM`** / Tiêu ngữ **`Độc lập - Tự do - Hạnh phúc`** (có gạch chân dưới tiêu ngữ); địa danh và ngày tháng: *`An Hòa, ngày ... tháng ... năm ...`* (in nghiêng).
@@ -47,4 +48,4 @@
 ## 4. Xuất file và báo kết quả
 - Xuất `.docx` vào `Cần thực hiện`. Đặt tên theo nội dung văn bản, viết tiếng Việt **không dấu**, dùng khoảng trắng để ngăn cách, **không dùng ký tự `-`, `_`** (Ví dụ: `Bao cao tong ket cong tac nam 2026.docx`, `Ke hoach cao diem tran ap toi pham.docx`).
 - Không ghi đè file gốc. File đang mở trong Word thì báo người dùng đóng, không tự tắt Word.
-- Kiểm tra file sau khi xuất (lề trang, Single, giãn đoạn 6pt/0pt, `Kính gửi:` không in đậm). Báo kết quả bằng tiếng Việt: thể thức Hành chính đã áp dụng, file đã tạo, các ô `[CẦN BỔ SUNG]` còn lại, những điểm lệch so với yêu cầu cấp trên.
+- Kiểm tra file sau khi xuất (lề trang, Single, giãn đoạn 6pt/0pt, `Kính gửi:` không in đậm, không có đoạn nào bị rớt 1 từ ở dòng cuối). Báo kết quả bằng tiếng Việt: thể thức Hành chính đã áp dụng, file đã tạo, các ô `[CẦN BỔ SUNG]` còn lại, những điểm lệch so với yêu cầu cấp trên.
