@@ -18,7 +18,7 @@
 - **Cấp ủy:**
   - Bí thư Chi bộ: Thượng tá Nguyễn Ngọc Thơm.
   - Phó Bí thư Chi bộ: Thiếu tá Cao Lê Hoàng Tạo.
-- **Quyền hạn, chức vụ người ký (mặc định):** `T/M CHI BỘ` / `BÍ THƯ` (hoặc `PHÓ BÍ THƯ` nếu ký thay).
+- **Quyền hạn, chức vụ người ký (mặc định):** `T/M CHI BỘ` / `BÍ THƯ` (hoặc `PHÓ BÍ THƯ` nếu ký thay). Không ghi cấp bậc hàm trước họ tên người ký trong văn bản Đảng.
 
 ## 3. Quy chuẩn định dạng & Thể thức (Hướng dẫn 36-HD/VPTW)
 - **Khổ giấy & Phông chữ:** Khổ A4; phông chữ Times New Roman, cỡ chữ 14 (trừ các thành phần có quy định cỡ chữ riêng như nơi nhận, số ký hiệu).
@@ -28,24 +28,27 @@
   - Khoảng cách giữa hàng cách hàng trong một đoạn văn bản: Chế độ **Single** (1.0).
   - Khoảng cách đoạn cách đoạn (nội dung chính): **6pt** (Before 0pt, After 6pt).
   - Đối với phần **tiêu đề, tiêu đề Đảng, và phần nơi nhận**: Khoảng cách đoạn là **0pt** (Before 0pt, After 0pt, Line spacing: Single).
-- **Quy tắc in đậm:**
-  - Phần `Kính gửi:` (nếu có) trình bày chữ đứng, **không in đậm**.
-  - Chỉ in đậm các tiêu đề, mục lục (ví dụ: I., II., 1., 2., tên loại văn bản, tên tổ chức Đảng ban hành, tiêu đề Đảng, khối ký).
+- **Quy tắc chống từ đơn cuối đoạn:** Dòng cuối cùng ở các đoạn văn bản **không được để 1 từ lẻ**. Phải xử lý thu gọn lên dòng trên (điều chỉnh độ giãn ký tự/câu chữ hợp lý) hoặc đảm bảo dòng cuối cùng có **ít nhất 02 từ**.
+- **Quy tắc in đậm & Mục lục:**
+  - **Tiêu đề / Mục lục đứng rời thành một dòng riêng** (ví dụ: `I. MỤC ĐÍCH, YÊU CẦU`, `1. Tổ chức quán triệt...`): **In đậm cả dòng**.
+  - **Đoạn văn bản nội dung gắn liền ngay sau số mục lục** (ví dụ: **`1.`** `Thống nhất nhận thức...`, **`1.`** `Đồng chí Bí thư Chi bộ chịu trách nhiệm...`): **Chỉ in đậm phần số mục lục (`1.`, `2.`, `3.`)**, toàn bộ phần nội dung phía sau trình bày chữ đứng, **không in đậm**.
+  - **Phần `Kính gửi:`** (nếu có): trình bày chữ đứng, **không in đậm**.
+  - **Phụ lục:** Đối với các đoạn văn bản có viện dẫn/kèm phụ lục thì **chỉ ghi số phụ lục** (trình bày chữ thường, không in đậm). Chỉ **in đậm cả dòng phụ lục** khi phụ lục đứng rời thành tiêu đề/mục riêng, và phần nội dung của phụ lục phải **xuống hàng**.
 - **Đầu văn bản:**
-  - Góc trái: `ĐẢNG BỘ XÃ AN HÒA` / **`CHI BỘ CÔNG AN XÃ`** (in đậm, có đường kẻ ngang dưới tên chi bộ bằng 1/3 đến 1/2 độ dài dòng chữ).
-  - Góc phải: Tiêu đề Đảng **`ĐẢNG CỘNG SẢN VIỆT NAM`** (in hoa, đứng, đậm, cỡ chữ 14); bên dưới ghi địa danh và ngày tháng: *`An Hòa, ngày ... tháng ... năm ...`* (in nghiêng, cỡ chữ 14).
+  - Góc trái: `ĐẢNG BỘ XÃ AN HÒA` / **`CHI BỘ CÔNG AN XÃ`** (in đậm, bên dưới đặt dấu **`*`** căn giữa, **không dùng gạch ngang** như văn bản chính quyền).
+  - Góc phải: Tiêu đề Đảng **`ĐẢNG CỘNG SẢN VIỆT NAM`** (in hoa, đứng, đậm, cỡ chữ 14, **gạch chân trực tiếp hết dòng chữ này**); bên dưới ghi địa danh và ngày tháng: *`An Hòa, ngày ... tháng ... năm ...`* (in nghiêng, cỡ chữ 14).
 - **Số và Ký hiệu văn bản Đảng:**
   - Cấu trúc: `Số ...-NQ/CB` (Nghị quyết), `Số ...-BC/CB` (Báo cáo), `Số ...-KH/CB` (Kế hoạch), `Số ...-CTr/CB` (Chương trình), `Số ...-TTr/CB` (Tờ trình). Để trống số, ngày khi chưa ban hành.
 - **Tên loại và Trích yếu nội dung:**
-  - Căn giữa, chữ in hoa, đứng, đậm, cỡ chữ 14 (Ví dụ: **BÁO CÁO** / **Tổng kết công tác xây dựng Đảng năm...**), có đường kẻ ngang ngắn bên dưới trích yếu.
+  - Căn giữa, chữ in hoa, đứng, đậm, cỡ chữ 14 (Ví dụ: **BÁO CÁO** / **Tổng kết công tác xây dựng Đảng năm...**), bên dưới trích yếu dùng **5 dấu gạch nối `-----`** căn giữa (**không dùng gạch liền**).
 - **Nơi nhận văn bản Đảng:**
+  - Chữ `Nơi nhận:` trình bày **gạch dưới**, **không in đậm**, **không in nghiêng** (cỡ chữ 12, khoảng cách đoạn 0pt).
   - Ghi rõ:
     - `- Đảng ủy xã An Hòa (để báo cáo),`
     - `- Các đồng chí đảng viên trong Chi bộ,`
     - `- Lưu Chi bộ.`
-  - (Cỡ chữ 12, khoảng cách đoạn 0pt).
 
 ## 4. Xuất file và báo kết quả
 - Xuất `.docx` vào `Cần thực hiện`. Đặt tên theo nội dung văn bản, viết tiếng Việt **không dấu**, dùng khoảng trắng để ngăn cách, **không dùng ký tự `-`, `_`** (Ví dụ: `Bao cao tong ket cong tac xay dung Dang nam 2026.docx`, `Nghi quyet chi bo thang 12.docx`).
 - Không ghi đè file gốc. File đang mở trong Word thì báo người dùng đóng, không tự tắt Word.
-- Kiểm tra file sau khi xuất (lề trang, Single, giãn đoạn 6pt/0pt). Báo kết quả bằng tiếng Việt: thể thức văn bản Đảng đã áp dụng, file đã tạo, các ô `[CẦN BỔ SUNG]` còn lại, những điểm lệch so với yêu cầu cấp trên.
+- Kiểm tra file sau khi xuất (lề trang, Single, giãn đoạn 6pt/0pt, dấu `*`, gạch chân hết dòng tiêu đề Đảng, dấu `-----` dưới trích yếu, `Nơi nhận:` gạch dưới không đậm không nghiêng, không có đoạn nào bị rớt 1 từ ở dòng cuối). Báo kết quả bằng tiếng Việt: thể thức văn bản Đảng đã áp dụng, file đã tạo, các ô `[CẦN BỔ SUNG]` còn lại, những điểm lệch so với yêu cầu cấp trên.
