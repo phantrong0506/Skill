@@ -11,8 +11,20 @@
 
 ## 2. Danh mục điều hướng Skill chuyên biệt
 
-| Nhóm công việc / Ngữ cảnh yêu cầu | Tệp Skill áp dụng | Đường dẫn đọc trực tiếp (Raw URL) |
-| :--- | :--- | :--- |
-| **Soạn thảo văn bản Hành chính & Văn bản Đảng**<br>- Kế hoạch, báo cáo, công văn của Công an xã An Hòa (NĐ 30/2020/NĐ-CP)<br>- Nghị quyết, báo cáo, kế hoạch, tờ trình của Chi bộ Công an xã (HD 36-HD/VPTW)<br>- Quy chuẩn lề trang, giãn dòng Single, giãn đoạn 6pt/0pt, xuất `.docx` tên tiếng Việt không dấu, không chứa ký tự `-`, `_` | `VANBAN.md` | https://raw.githubusercontent.com/phantrong0506/Skill/main/VANBAN.md |
-| **Truyền thông & Thông báo công cộng (Facebook)**<br>- Viết bài tuyên truyền pháp luật, cảnh báo phương thức thủ đoạn tội phạm<br>- Thông báo thủ tục hành chính, lịch làm việc, đợt cao điểm cho người dân | `FACEBOOK.md` | https://raw.githubusercontent.com/phantrong0506/Skill/main/FACEBOOK.md |
-| **Tổng hợp & Đối chiếu số liệu định kỳ**<br>- Thống kê, rà soát chỉ tiêu tuần, tháng, quý, năm, đợt cao điểm<br>- Đối chiếu tính khớp đúng giữa các bảng biểu và báo cáo của các Tổ | `BAOCAO_SOLIEU.md
+| Nhóm | Ngữ cảnh / Yêu cầu của người dùng | Tệp Skill áp dụng | Đường dẫn đọc trực tiếp (Raw URL) |
+| :--- | :--- | :--- | :--- |
+| **Văn bản** | **Văn bản Hành chính (NĐ 30/2020/NĐ-CP)**<br>Kế hoạch, báo cáo, công văn Công an xã An Hòa (`Single`, `6pt/0pt`, `Kính gửi:` không in đậm, xuất `.docx` không dấu, không `-`, `_`) | `vanban/VB_HANHCHINH.md` | https://raw.githubusercontent.com/phantrong0506/Skill/main/vanban/VB_HANHCHINH.md |
+| **Văn bản** | **Văn bản Đảng (Hướng dẫn 36-HD/VPTW)**<br>Nghị quyết, báo cáo, kế hoạch, tờ trình Chi bộ Công an xã (`Single`, `6pt/0pt`, xuất `.docx` không dấu, không `-`, `_`) | `vanban/VB_DANG.md` | https://raw.githubusercontent.com/phantrong0506/Skill/main/vanban/VB_DANG.md |
+| **Số liệu** | **Tổng hợp & Đối chiếu số liệu định kỳ**<br>Thống kê chỉ tiêu tuần, tháng, quý, năm; kiểm tra tính khớp đúng giữa các bảng biểu | `BAOCAO_SOLIEU.md` | https://raw.githubusercontent.com/phantrong0506/Skill/main/BAOCAO_SOLIEU.md |
+| **Facebook** | **Truyền thông & Thông báo công cộng**<br>Bài tuyên truyền pháp luật, cảnh báo thủ đoạn tội phạm, thông báo thủ tục hành chính | `facebook/FACEBOOK.md` | https://raw.githubusercontent.com/phantrong0506/Skill/main/facebook/FACEBOOK.md |
+| **YouTube** | **Kịch bản, SEO & Slideshow video**<br>Lên kịch bản video dài, trình chiếu Canva, tối ưu tiêu đề/mô tả | `youtube/YOUTUBE.md` | https://raw.githubusercontent.com/phantrong0506/Skill/main/youtube/YOUTUBE.md |
+| **TikTok** | **Kịch bản video ngắn & Hashtag**<br>Kịch bản 30–60 giây (có hook mở đầu), caption ngắn gọn | `tiktok/TIKTOK.md` | https://raw.githubusercontent.com/phantrong0506/Skill/main/tiktok/TIKTOK.md |
+| **Phần mềm** | **Thiết kế, lập trình & Sửa lỗi**<br>Xây dựng ứng dụng web, công cụ quản lý, tự động hóa công việc | `PHANMEM.md` | https://raw.githubusercontent.com/phantrong0506/Skill/main/PHANMEM.md |
+
+---
+
+## 3. Quy trình thực thi chuẩn cho AI
+1. **Phân loại yêu cầu:** Xác định nội dung công việc thuộc nhóm nào trong Bảng mục 2.
+2. **Nạp quy tắc chuyên biệt:** Truy cập vào `Raw URL` của tệp Skill tương ứng để đọc toàn bộ thông số kỹ thuật. *(Nếu tệp chưa được tạo trên kho lưu trữ, áp dụng quy tắc chung tại Mục 1 và thông báo để người dùng bổ sung).*
+3. **Rà soát đầu vào:** Kiểm tra tài liệu/số liệu người dùng cung cấp; thiếu dữ liệu bắt buộc thì hỏi lại trước khi xuất bản.
+4. **Thực hiện & Báo cáo:** Hoàn thiện sản phẩm đúng chuẩn, xuất file theo quy định đặt tên và báo cáo rõ loại thể thức/quy tắc đã áp dụng.
