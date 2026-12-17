@@ -30,7 +30,7 @@
   - **Tiêu đề / Mục lục đứng rời thành một dòng riêng** (ví dụ: `I- MỤC ĐÍCH, YÊU CẦU`, `1. Tổ chức quán triệt...`): **In đậm cả dòng**.
   - **Đoạn văn bản nội dung gắn liền ngay sau số mục lục** (ví dụ: **`1.`** `Thống nhất nhận thức...`): **Chỉ in đậm phần số mục lục (`1.`, `2.`, `3.`)**, toàn bộ phần nội dung phía sau trình bày chữ đứng, **không in đậm**.
   - **Phần `Kính gửi:`** (nếu có): trình bày chữ đứng, **không in đậm** (kể cả chữ "Kính gửi:" và tên đơn vị/cá nhân nhận).
-
+- **Đối với việc xây dựng kế hoạch:** Trong phần **Tổ chức thực hiện**, bắt buộc phải **phân chia nhiệm vụ cụ thể cho từng Tổ** chuyên môn phù hợp với chức năng, nhiệm vụ và yêu cầu của kế hoạch.
 ## 4. Xuất file và báo kết quả
 - Xuất `.docx` vào `Cần thực hiện`. Đặt tên theo nội dung văn bản, viết tiếng Việt **không dấu**, dùng khoảng trắng để ngăn cách, **không dùng ký tự `-`, `_`**.
 - Không ghi đè file gốc. File đang mở trong Word thì báo người dùng đóng, không tự tắt Word.
