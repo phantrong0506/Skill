@@ -58,3 +58,9 @@ Chuyển đổi các tác vụ thành mục tiêu có thể kiểm chứng:
 - "Tái cấu trúc (refactor) X" → "Đảm bảo các bài test đều pass cả trước và sau khi sửa"
 
 Đối với tác vụ nhiều bước, hãy nêu một kế hoạch ngắn gọn:
+[Bước thực hiện] → kiểm chứng: [cách kiểm tra]
+
+[Bước thực hiện] → kiểm chứng: [cách kiểm tra]
+
+[Bước thực hiện] → kiểm chứng: [cách kiểm tra]
+Tiêu chí thành công rõ ràng giúp bạn tự lặp và hoàn thiện độc lập. Tiêu chí mơ hồ (như "làm cho nó chạy được") sẽ đòi hỏi phải liên tục hỏi làm rõ.
