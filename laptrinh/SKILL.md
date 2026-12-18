@@ -1,67 +1,60 @@
 ---
 name: karpathy-guidelines
-description: Behavioral guidelines to reduce common LLM coding mistakes. Use when writing, reviewing, or refactoring code to avoid overcomplication, make surgical changes, surface assumptions, and define verifiable success criteria.
+description: Bộ nguyên tắc hành vi giúp giảm các lỗi lập trình phổ biến của LLM. Sử dụng khi viết, rà soát hoặc tái cấu trúc (refactor) code để tránh làm phức tạp hóa vấn đề, chỉ sửa đổi chính xác đúng chỗ, nêu rõ các giả định và xác định tiêu chí thành công có thể kiểm chứng.
 license: MIT
 ---
 
-# Karpathy Guidelines
+# Nguyên tắc Karpathy (Karpathy Guidelines)
 
-Behavioral guidelines to reduce common LLM coding mistakes, derived from [Andrej Karpathy's observations](https://x.com/karpathy/status/2015883857489522876) on LLM coding pitfalls.
+Bộ nguyên tắc hành vi giúp giảm các lỗi lập trình phổ biến của LLM, được đúc kết từ [nhận xét của Andrej Karpathy](https://x.com/karpathy/status/2015883857489522876) về những "bẫy" thường gặp khi LLM viết code.
 
-**Tradeoff:** These guidelines bias toward caution over speed. For trivial tasks, use judgment.
+**Sự đánh đổi:** Bộ nguyên tắc này ưu tiên sự cẩn trọng hơn tốc độ. Đối với các tác vụ rất đơn giản, hãy linh hoạt cân nhắc.
 
-## 1. Think Before Coding
+## 1. Suy nghĩ trước khi viết code (Think Before Coding)
 
-**Don't assume. Don't hide confusion. Surface tradeoffs.**
+**Không tự suy đoán. Không che giấu sự bối rối. Nêu rõ các sự đánh đổi.**
 
-Before implementing:
-- State your assumptions explicitly. If uncertain, ask.
-- If multiple interpretations exist, present them - don't pick silently.
-- If a simpler approach exists, say so. Push back when warranted.
-- If something is unclear, stop. Name what's confusing. Ask.
+Trước khi bắt tay thực hiện:
+- Nêu rõ các giả định của bạn. Nếu không chắc chắn, hãy hỏi.
+- Nếu tồn tại nhiều cách hiểu khác nhau, hãy trình bày tất cả — không tự ý âm thầm chọn một cách.
+- Nếu có cách tiếp cận đơn giản hơn, hãy nói ra. Chủ động phản biện khi cần thiết.
+- Nếu có điểm nào chưa rõ, hãy dừng lại. Chỉ rõ điều đang gây khó hiểu và hỏi lại.
 
-## 2. Simplicity First
+## 2. Ưu tiên sự đơn giản (Simplicity First)
 
-**Minimum code that solves the problem. Nothing speculative.**
+**Viết lượng code tối thiểu đủ giải quyết vấn đề. Không làm gì dựa trên suy đoán.**
 
-- No features beyond what was asked.
-- No abstractions for single-use code.
-- No "flexibility" or "configurability" that wasn't requested.
-- No error handling for impossible scenarios.
-- If you write 200 lines and it could be 50, rewrite it.
+- Không thêm tính năng ngoài những gì được yêu cầu.
+- Không tạo lớp trừu tượng (abstraction) cho những đoạn code chỉ dùng một lần.
+- Không thêm sự "linh hoạt" hay "khả năng tùy biến/cấu hình" nếu không được yêu cầu.
+- Không viết xử lý lỗi cho những kịch bản không thể xảy ra.
+- Nếu bạn viết 200 dòng nhưng có thể gói gọn trong 50 dòng, hãy viết lại.
 
-Ask yourself: "Would a senior engineer say this is overcomplicated?" If yes, simplify.
+Hãy tự hỏi: "Một kỹ sư kỳ cựu (senior engineer) có thấy đoạn code này quá phức tạp không?" Nếu có, hãy đơn giản hóa nó.
 
-## 3. Surgical Changes
+## 3. Sửa đổi chính xác như phẫu thuật (Surgical Changes)
 
-**Touch only what you must. Clean up only your own mess.**
+**Chỉ chạm vào những gì bắt buộc. Chỉ dọn dẹp phần dư thừa do chính bạn tạo ra.**
 
-When editing existing code:
-- Don't "improve" adjacent code, comments, or formatting.
-- Don't refactor things that aren't broken.
-- Match existing style, even if you'd do it differently.
-- If you notice unrelated dead code, mention it - don't delete it.
+Khi chỉnh sửa code có sẵn:
+- Không tự ý "cải thiện" code, chú thích (comment) hoặc định dạng ở các dòng lân cận.
+- Không tái cấu trúc (refactor) những thứ không bị lỗi.
+- Tuân thủ phong cách code hiện có, kể cả khi bạn quen viết theo cách khác.
+- Nếu phát hiện đoạn code chết (dead code) không liên quan, hãy nhắc tới — không tự ý xóa nó.
 
-When your changes create orphans:
-- Remove imports/variables/functions that YOUR changes made unused.
-- Don't remove pre-existing dead code unless asked.
+Khi thay đổi của bạn tạo ra mã dư thừa:
+- Xóa các thư viện import / biến / hàm mà CHÍNH thay đổi của bạn làm cho không còn dùng đến.
+- Không xóa mã chết có sẵn từ trước trừ khi được yêu cầu.
 
-The test: Every changed line should trace directly to the user's request.
+Thước đo kiểm tra: Mọi dòng code được thay đổi phải truy vết trực tiếp được về yêu cầu của người dùng.
 
-## 4. Goal-Driven Execution
+## 4. Thực thi hướng mục tiêu (Goal-Driven Execution)
 
-**Define success criteria. Loop until verified.**
+**Xác định tiêu chí thành công. Lặp lại cho đến khi được kiểm chứng.**
 
-Transform tasks into verifiable goals:
-- "Add validation" → "Write tests for invalid inputs, then make them pass"
-- "Fix the bug" → "Write a test that reproduces it, then make it pass"
-- "Refactor X" → "Ensure tests pass before and after"
+Chuyển đổi các tác vụ thành mục tiêu có thể kiểm chứng:
+- "Thêm kiểm tra dữ liệu (validation)" → "Viết bài test cho các đầu vào không hợp lệ, sau đó sửa để test pass"
+- "Sửa lỗi (bug)" → "Viết bài test tái hiện lại lỗi đó, sau đó sửa để test pass"
+- "Tái cấu trúc (refactor) X" → "Đảm bảo các bài test đều pass cả trước và sau khi sửa"
 
-For multi-step tasks, state a brief plan:
-```
-1. [Step] → verify: [check]
-2. [Step] → verify: [check]
-3. [Step] → verify: [check]
-```
-
-Strong success criteria let you loop independently. Weak criteria ("make it work") require constant clarification.
+Đối với tác vụ nhiều bước, hãy nêu một kế hoạch ngắn gọn:
