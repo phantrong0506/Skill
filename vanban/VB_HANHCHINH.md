@@ -21,6 +21,7 @@
 - **Nơi nhận:**
   - Kế hoạch: Phòng cấp trên - CAT (để báo cáo); Đảng ủy, UBND xã (để báo cáo); Lãnh đạo CAX; Các Tổ (thực hiện); Lưu: VT, TMTH.
   - Báo cáo: Phòng cấp trên - CAT; Lưu: VT, TMTH.
+  - Lưu: VT, TH đều đổi thành - Lưu: VT, TMTH.
 - Báo cáo bám đúng đề cương của công văn yêu cầu và văn phong báo cáo mẫu.
 - TH đều sửa thành TMTH
 - Tổ Tổng hợp đều đổi thành Tham mưu tổng hợp
