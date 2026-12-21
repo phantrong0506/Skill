@@ -23,6 +23,6 @@
   - Báo cáo: Phòng cấp trên - CAT; Lưu: VT, TMTH.
 - Báo cáo bám đúng đề cương của công văn yêu cầu và văn phong báo cáo mẫu.
 - TH đều sửa thành TMTH
-
+- Tổ Tổng hợp đều đổi thành Tham mưu tổng hợp
 ## 3. Kiểm tra & Đặt tên file đặc thù
 - Ví dụ đặt tên: `Bao cao tong ket cong tac nam 2026.docx`, `Ke hoach cao diem tran ap toi pham.docx`.
