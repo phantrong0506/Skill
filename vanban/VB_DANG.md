@@ -25,7 +25,8 @@
   - Ghi rõ:
     - `- Đảng ủy xã An Hòa (để báo cáo),`
     - `- Các đồng chí đảng viên trong Chi bộ,`
-    - `- Lưu Chi bộ.`
+    - `- Lưu CB.`
+    - Người ký mặc định là TM/CHI BỘ, PHÓ BÍ THƯ Cao Lê Hoàng Tạo; PHÓ BÍ THƯ IN THƯỜNG, KHÔNG ĐẬM; còn lại thì in đậm
 
 ## 3. Kiểm tra & Đặt tên file đặc thù
 - Ví dụ đặt tên: `Bao cao tong ket cong tac xay dung Dang nam 2026.docx`, `Nghi quyet chi bo thang 12.docx`.
