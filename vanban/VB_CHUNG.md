@@ -19,7 +19,11 @@
 
 ## 3. Quy chuẩn định dạng & Thể thức chung
 - **Khổ giấy & Phông chữ:** Khổ A4; phông chữ Times New Roman, cỡ chữ 14 (trừ các thành phần có quy định cỡ chữ riêng như nơi nhận, số ký hiệu, tiêu ngữ).
-- **Căn lề & Thụt dòng:** Căn đều hai bên (Justified); thụt đầu dòng đoạn văn 1 cm (hoặc 1,27 cm thống nhất toàn văn bản).
+- **Căn lề & Thụt dòng:** Căn đều hai bên (Justified).
+  - **Thụt đầu dòng (bắt buộc):** Tất cả đoạn văn bản **từ phần `Căn cứ` đến hết phần kết thúc thực hiện** (ví dụ: `Tổ chức thực hiện` trong kế hoạch; phần `Yêu cầu` / `Đề nghị` cuối báo cáo, tờ trình... ngay trước phần nơi nhận và chữ ký) phải **canh đầu dòng thứ nhất (First line indent) 1,1 cm theo thước** (Word: Paragraph > Indentation > Special: First line > By: 1,1 cm; Left = 0 cm, Right = 0 cm).
+  - Áp dụng cho mọi đoạn trong phạm vi trên, kể cả các dòng `Căn cứ...`, đoạn nội dung, đoạn gắn số mục lục và dòng mục lục.
+  - **Không áp dụng** cho: quốc hiệu - tiêu ngữ, tiêu đề Đảng, số ký hiệu, trích yếu, `Kính gửi:`, nơi nhận, chức danh - chữ ký.
+  - Không dùng phím Tab hoặc dấu cách để tạo khoảng thụt; phải đặt bằng thông số Paragraph / thước. Toàn văn bản dùng một giá trị thống nhất là 1,1 cm.
 - **Lề trang:** Trên 2 cm, dưới 2 cm, trái 3 cm, phải 1,7 cm.
 - **Khoảng cách dòng & đoạn (Line & Paragraph Spacing):**
   - Khoảng cách giữa hàng cách hàng trong một đoạn văn bản: Chế độ **Single** (1.0).
@@ -34,5 +38,5 @@
 ## 4. Xuất file và báo kết quả
 - Xuất `.docx` vào `Cần thực hiện`. Đặt tên theo nội dung văn bản, viết tiếng Việt **không dấu**, dùng khoảng trắng để ngăn cách, **không dùng ký tự `-`, `_`**.
 - Không ghi đè file gốc. File đang mở trong Word thì báo người dùng đóng, không tự tắt Word.
-- Kiểm tra file sau khi xuất (lề trang, Single, giãn đoạn 6pt/0pt, `Kính gửi:` không in đậm, không có đoạn nào bị rớt 1 từ ở dòng cuối) cùng các tiêu chí riêng của từng loại văn bản.
+- Kiểm tra file sau khi xuất (lề trang, thụt đầu dòng First line 1,1 cm từ `Căn cứ` đến hết phần kết thúc thực hiện, Single, giãn đoạn 6pt/0pt, `Kính gửi:` không in đậm, không có đoạn nào bị rớt 1 từ ở dòng cuối) cùng các tiêu chí riêng của từng loại văn bản.
 - Báo kết quả bằng tiếng Việt: thể thức đã áp dụng, file đã tạo, các ô `[CẦN BỔ SUNG]` còn lại, những điểm lệch so với yêu cầu cấp trên.
