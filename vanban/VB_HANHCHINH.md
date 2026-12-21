@@ -19,9 +19,10 @@
   - Mở đầu: *"Thực hiện [văn bản cấp trên], Công an xã An Hòa xây dựng Kế hoạch triển khai thực hiện như sau:"*.
   - Kết thúc: *"Yêu cầu các Tổ thuộc Công an xã nghiêm túc triển khai thực hiện./."*
 - **Nơi nhận:**
-  - Kế hoạch: Phòng cấp trên - CAT (để báo cáo); Đảng ủy, UBND xã (để báo cáo); Lãnh đạo CAX; Các Tổ (thực hiện); Lưu: VT, TH.
-  - Báo cáo: Phòng cấp trên - CAT; Lưu: VT, TH.
+  - Kế hoạch: Phòng cấp trên - CAT (để báo cáo); Đảng ủy, UBND xã (để báo cáo); Lãnh đạo CAX; Các Tổ (thực hiện); Lưu: VT, TMTH.
+  - Báo cáo: Phòng cấp trên - CAT; Lưu: VT, TMTH.
 - Báo cáo bám đúng đề cương của công văn yêu cầu và văn phong báo cáo mẫu.
+- TH đều sửa thành TMTH
 
 ## 3. Kiểm tra & Đặt tên file đặc thù
 - Ví dụ đặt tên: `Bao cao tong ket cong tac nam 2026.docx`, `Ke hoach cao diem tran ap toi pham.docx`.
