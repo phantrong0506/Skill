@@ -13,9 +13,11 @@
 
 | Nhóm | Ngữ cảnh / Yêu cầu của người dùng | Tệp Skill áp dụng | Đường dẫn đọc trực tiếp (Raw URL) |
 | :--- | :--- | :--- | :--- |
-| **Văn bản** | **Quy tắc chung Văn bản (Nền tảng bắt buộc)**<br>Bảo mật, rà soát, nhân sự chung, khổ giấy A4, Times New Roman 14, căn lề, `Single`, `6pt/0pt`, chống từ đơn, in đậm chung, xuất `.docx` không dấu, không `-`, `_` | `vanban/VB_CHUNG.md` | https://raw.githubusercontent.com/phantrong0506/Skill/main/vanban/VB_CHUNG.md |
+| **Văn bản** | **Quy tắc chung Văn bản (Nền tảng bắt buộc)**<br>Bảo mật, rà soát, nhân sự chung, khổ giấy A4, Times New Roman, thông số phân biệt Đảng và hành chính, chống từ đơn, in đậm chung, xuất `.docx` không dấu, không `-`, `_` | `vanban/VB_CHUNG.md` | https://raw.githubusercontent.com/phantrong0506/Skill/main/vanban/VB_CHUNG.md |
 | **Văn bản** | **Văn bản Hành chính (NĐ 30/2020/NĐ-CP)**<br>Kế hoạch, báo cáo, công văn Công an xã An Hòa *(Áp dụng kèm `VB_CHUNG.md`)* | `vanban/VB_HANHCHINH.md` | https://raw.githubusercontent.com/phantrong0506/Skill/main/vanban/VB_HANHCHINH.md |
-| **Văn bản** | **Văn bản Đảng (Hướng dẫn 36-HD/VPTW)**<br>Nghị quyết, báo cáo, kế hoạch, tờ trình Chi bộ Công an xã *(Áp dụng kèm `VB_CHUNG.md`)* | `vanban/VB_DANG.md` | https://raw.githubusercontent.com/phantrong0506/Skill/main/vanban/VB_DANG.md |
+| **Văn bản** | **Văn bản Đảng (Hướng dẫn 05-HD/VPTW, ngày 27/5/2026)**<br>Nghị quyết, báo cáo, kế hoạch, tờ trình Chi bộ Công an xã *(Áp dụng kèm `VB_CHUNG.md`)* | `vanban/VB_DANG.md` | https://raw.githubusercontent.com/phantrong0506/Skill/main/vanban/VB_DANG.md |
+| **Văn bản** | **Mẫu bố cục** từng loại văn bản | `vanban/VB_MAU.md` | https://raw.githubusercontent.com/phantrong0506/Skill/main/vanban/VB_MAU.md |
+| **Văn bản** | **Viết hoa, chữ viết tắt** | `vanban/VB_VIETHOA_VIETTAT.md` | https://raw.githubusercontent.com/phantrong0506/Skill/main/vanban/VB_VIETHOA_VIETTAT.md |
 | **Số liệu** | **Tổng hợp & Đối chiếu số liệu định kỳ**<br>Thống kê chỉ tiêu tuần, tháng, quý, năm; kiểm tra tính khớp đúng giữa các bảng biểu | `BAOCAO_SOLIEU.md` | https://raw.githubusercontent.com/phantrong0506/Skill/main/BAOCAO_SOLIEU.md |
 | **Facebook** | **Truyền thông & Thông báo công cộng**<br>Bài tuyên truyền pháp luật, cảnh báo thủ đoạn tội phạm, thông báo thủ tục hành chính | `facebook/FACEBOOK.md` | https://raw.githubusercontent.com/phantrong0506/Skill/main/facebook/FACEBOOK.md |
 | **YouTube** | **Kịch bản, SEO & Slideshow video**<br>Lên kịch bản video dài, trình chiếu Canva, tối ưu tiêu đề/mô tả | `youtube/YOUTUBE.md` | https://raw.githubusercontent.com/phantrong0506/Skill/main/youtube/YOUTUBE.md |

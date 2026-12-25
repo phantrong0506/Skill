@@ -1,33 +1,48 @@
-# QUY TẮC RIÊNG SOẠN THẢO VĂN BẢN ĐẢNG - CHI BỘ CÔNG AN XÃ AN HÒA
+# QUY TẮC RIÊNG VĂN BẢN ĐẢNG - CHI BỘ CÔNG AN XÃ AN HÒA
 
-> **Bắt buộc áp dụng kèm `VB_CHUNG.md`** khi soạn thảo văn bản nhân danh **Chi bộ Công an xã An Hòa** (nghị quyết, báo cáo chi bộ, kế hoạch/chương trình công tác Đảng, tờ trình cấp ủy theo **Hướng dẫn 36-HD/VPTW**).
+> Áp dụng kèm `VB_CHUNG.md`. Căn cứ: **Quy định 399-QĐ/TW ngày 09/01/2026** và **Hướng dẫn 05-HD/VPTW ngày 27/5/2026** (thay thế Hướng dẫn 36-HD/VPTW).
+> Đảng ủy Công an Trung ương được cụ thể hóa một số điểm của Hướng dẫn 05; nếu đơn vị nhận được văn bản đó thì áp dụng theo.
 
-## 1. Tổ chức Đảng & Cấp ủy
-- **Tổ chức Đảng:** Chi bộ Công an xã An Hòa, trực thuộc Đảng ủy xã An Hòa.
-- **Cấp ủy:**
-  - Bí thư Chi bộ: Thượng tá Nguyễn Ngọc Thơm.
-  - Phó Bí thư Chi bộ: Thiếu tá Cao Lê Hoàng Tạo.
-- **Quyền hạn, chức vụ người ký (mặc định):** `T/M CHI BỘ` / `BÍ THƯ` (hoặc `PHÓ BÍ THƯ` nếu ký thay). Không ghi cấp bậc hàm trước họ tên người ký trong văn bản Đảng.
-- **Khoảng trống ký tên:** Chừa rộng **6 dòng trống** giữa dòng chức vụ người ký và họ tên người ký để đủ không gian ký tay và đóng dấu.
+## 1. Tổ chức, người ký
+- Chi bộ Công an xã An Hòa, trực thuộc Đảng ủy xã An Hòa.
+- Bí thư: Nguyễn Ngọc Thơm. Phó Bí thư: Cao Lê Hoàng Tạo.
+- Ký mặc định: `T/M CHI BỘ` / `PHÓ BÍ THƯ` / Cao Lê Hoàng Tạo (khi được phân công). Bí thư ký thì ghi `BÍ THƯ`.
+- **Không ghi quân hàm**, học vị, danh hiệu trước họ tên.
+- Chừa 6 dòng trống để ký. Chi bộ không có con dấu riêng; cần dấu thì ký thừa lệnh để dùng dấu cấp ủy cấp trên.
 
-## 2. Quy chuẩn định dạng & Thể thức riêng (Hướng dẫn 36-HD/VPTW)
-- **Quy tắc mục lục La Mã:** Đối với các mục lục đánh số bằng ký tự La Mã thì dùng **dấu gạch nối `-`** thay vì dấu chấm `.` (ví dụ: **`I-`**, **`II-`**, **`III-`**; **không dùng** `I.`, `II.`, `III.`).
-- **Phụ lục:** Đối với các đoạn văn bản có viện dẫn/kèm phụ lục thì **chỉ ghi số phụ lục** (trình bày chữ thường, không in đậm). Chỉ **in đậm cả dòng phụ lục** khi phụ lục đứng rời thành tiêu đề/mục riêng, và phần nội dung của phụ lục phải **xuống hàng**.
-- **Đầu văn bản:**
-  - Góc trái: `ĐẢNG BỘ XÃ AN HÒA` / **`CHI BỘ CÔNG AN XÃ`** (in đậm, bên dưới đặt dấu **`*`** căn giữa, **không dùng gạch ngang** như văn bản chính quyền).
-  - Góc phải: Tiêu đề Đảng **`ĐẢNG CỘNG SẢN VIỆT NAM`** (in hoa, đứng, đậm, cỡ chữ 14, **gạch chân trực tiếp hết dòng chữ này**); bên dưới ghi địa danh và ngày tháng: *`An Hòa, ngày ... tháng ... năm ...`* (in nghiêng, cỡ chữ 14).
-- **Số và Ký hiệu văn bản Đảng:**
-  - Cấu trúc: `Số ...-NQ/CB` (Nghị quyết), `Số ...-BC/CB` (Báo cáo), `Số ...-KH/CB` (Kế hoạch), `Số ...-CTr/CB` (Chương trình), `Số ...-TTr/CB` (Tờ trình). Để trống số, ngày khi chưa ban hành.
-- **Tên loại và Trích yếu nội dung:**
-  - Căn giữa, chữ in hoa, đứng, đậm, cỡ chữ 14 (Ví dụ: **BÁO CÁO** / **Tổng kết công tác xây dựng Đảng năm...**), bên dưới trích yếu dùng **5 dấu gạch nối `-----`** căn giữa (**không dùng gạch liền**).
-- **Nơi nhận văn bản Đảng:**
-  - Chữ `Nơi nhận:` trình bày **gạch dưới**, **không in đậm**, **không in nghiêng** (cỡ chữ 12, khoảng cách đoạn 0pt).
-  - Ghi rõ:
-    - `- Đảng ủy xã An Hòa (để báo cáo),`
-    - `- Các đồng chí đảng viên trong Chi bộ,`
-    - `- Lưu CB.`
-    - Người ký mặc định là TM/CHI BỘ, PHÓ BÍ THƯ Cao Lê Hoàng Tạo; PHÓ BÍ THƯ IN THƯỜNG, KHÔNG ĐẬM; còn lại thì in đậm
+## 2. Thể thức và kỹ thuật trình bày
+| Thành phần | Trình bày | Cỡ, kiểu chữ |
+| :-- | :-- | :-- |
+| Tiêu đề `ĐẢNG CỘNG SẢN VIỆT NAM` | Góc phải dòng đầu; đường kẻ liền bên dưới, dài bằng tiêu đề | 15, hoa, đậm |
+| Cấp trên `ĐẢNG BỘ XÃ AN HÒA` | Góc trái, ngang tiêu đề | 14, hoa, đứng, **không đậm** |
+| `CHI BỘ CÔNG AN XÃ` | Dưới cấp trên; dấu `*` bên dưới | 14, hoa, đậm |
+| Số, ký hiệu | `Số 01-KH/CB` (không có dấu hai chấm; số dưới 10 thêm 0) | 14, đứng |
+| Địa danh, ngày | `An Hòa, ngày 05 tháng 01 năm 2026` (ngày dưới 10, tháng 1 và 2 thêm 0) | 14, nghiêng |
+| Tên loại | Giữa trang | 15, hoa, đậm |
+| Trích yếu | Dưới tên loại; dưới có `-----` | 14, **chữ thường**, đậm |
+| Trích yếu công văn | Dưới số, ký hiệu; bắt đầu "về..." | 12, nghiêng |
+| Nội dung | Đều hai bên, thụt 10 mm, Exactly 18-22pt, giãn đoạn từ 6pt | 14-15 |
+| Quyền hạn `T/M CHI BỘ` | Góc phải | 14, hoa, đậm |
+| Chức vụ `PHÓ BÍ THƯ` | Dưới quyền hạn | 14, hoa, **không đậm** |
+| Họ tên | Dưới chữ ký | 14, đậm |
+| `Kính gửi:` / `Kính trình:` | Công văn: giữa trang đầu; tờ trình: dưới trích yếu | chữ dẫn 14 nghiêng; tên nơi nhận đứng |
+| `Nơi nhận:` | Góc trái; gạch chân | 14, đứng, không đậm |
+| Danh sách nơi nhận | Cuối mỗi dòng `;`, dòng lưu kết thúc `.` | 12, đứng |
 
-## 3. Kiểm tra & Đặt tên file đặc thù
-- Ví dụ đặt tên: `Bao cao tong ket cong tac xay dung Dang nam 2026.docx`, `Nghi quyet chi bo thang 12.docx`.
-- Kiểm tra bổ sung sau khi xuất: dấu `*`, gạch chân hết dòng tiêu đề Đảng, dấu `-----` dưới trích yếu, mục lục La Mã `I-`, `II-`, khoảng trống ký 6 dòng, `Nơi nhận:` gạch dưới không đậm không nghiêng.
+- Lề: trên 20, dưới 20, trái 30, phải 15 mm (in 2 mặt, mặt sau đảo trái phải).
+- Căn cứ (nếu có): mỗi căn cứ một dòng, đầu dòng `-`, cuối `;`, căn cứ cuối `.`; chữ đứng.
+- Công văn, tờ trình: dòng đầu nơi nhận là `- Như trên;`.
+- Nơi nhận mặc định:
+  - `- Đảng ủy xã An Hòa (để báo cáo);`
+  - `- Các đồng chí đảng viên trong Chi bộ;`
+  - `- Lưu Chi bộ.`
+- Ký hiệu: NQ, BC, KH, CTr, TTr, QĐ (quyết định, quy định), KL, TB, BB, CV; tên cơ quan: CB.
+- Số được đánh liên tục riêng cho từng tên loại **trong một nhiệm kỳ** (không đánh lại theo năm).
+- Phụ lục: đánh số Ả Rập; dưới tiêu đề phụ lục ghi "Kèm theo ... số ..., ngày ... của ...".
+
+## 3. Quy ước riêng của đơn vị (không phải yêu cầu của Hướng dẫn 05)
+- Mục La Mã dùng gạch nối: `I-`, `II-`, `III-`.
+- Trong câu chỉ ghi số phụ lục, chữ thường, không đậm; phụ lục đứng thành tiêu đề thì đậm cả dòng, nội dung xuống hàng.
+
+## 4. Kiểm tra sau khi xuất
+Lề phải 15 mm; thụt 10 mm; Exactly 18pt; tiêu đề cỡ 15 có đường kẻ; dấu `*`; `-----`; nơi nhận dùng `;` và `.`; không có quân hàm ở khối ký.
