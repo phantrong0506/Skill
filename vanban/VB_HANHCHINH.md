@@ -34,6 +34,8 @@
 - Bố cục mục: `I.`, `II.` đậm; khoản `1.`; điểm `a)`. Phụ lục đánh số La Mã.
 - Kết thúc nội dung bằng `./.`
 
+- Địa danh, ngày tháng năm trình bày **ngang hàng** với số, ký hiệu văn bản (script dùng chung một hàng bảng).
+
 ## 3. Ký hiệu
 `/KH-CAX` (kế hoạch), `/BC-CAX` (báo cáo), `/TTr-CAX` (tờ trình), `/TB-CAX` (thông báo), `/QĐ-CAX` (quyết định), `/CAX-TMTH` (công văn). Chưa ban hành thì để trống số, ngày.
 

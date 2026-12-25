@@ -12,6 +12,7 @@ from docx.shared import Mm, Pt
 FONT = "Times New Roman"
 # Độ rộng chữ đậm Times New Roman (mm trên mỗi pt), đo bằng phông cùng kích thước Liberation Serif.
 RONG_TIEU_NGU, RONG_DON_VI = 4.3125, 3.7046
+RONG_TIEU_DE_DANG = 4.8483
 SO_TRONG = "\u00a0" * 10
 CFG = {"dang": dict(le=(20, 20, 30, 17), exact=None, het="."),
        "hanhchinh": dict(le=(20, 20, 30, 17), exact=None, het="./.")}
@@ -46,18 +47,19 @@ def dai(text, size, hoa):
     """Ước lượng độ dài dòng chữ (mm)."""
     return len(text) * size * (0.66 if hoa else 0.47) * 0.3528
 
-def table(doc, widths):
-    t = doc.add_table(rows=1, cols=len(widths)); t.autofit = False
+def table(doc, widths, rows=1):
+    t = doc.add_table(rows=rows, cols=len(widths)); t.autofit = False
     t.alignment = WD_TABLE_ALIGNMENT.CENTER
     for col, w in zip(t.columns, widths):
         col.width = Mm(w)
-    for cell, w in zip(t.rows[0].cells, widths):
+    cells = [c for r in t.rows for c in r.cells]
+    for cell, w in zip(cells, list(widths) * rows):
         cell.width = Mm(w)
         mar = OxmlElement("w:tcMar")
         for side in ("left", "right"):
             e = OxmlElement("w:" + side); e.set(qn("w:w"), "0"); e.set(qn("w:type"), "dxa"); mar.append(e)
         cell._tc.get_or_add_tcPr().append(mar)
-    return t.rows[0].cells
+    return cells
 
 def first(cell, *a, **k):
     return para(cell, *a, p=cell.paragraphs[0], **k)
@@ -85,7 +87,7 @@ def tao(data, out):
     cv = not d("ten_loai")
 
     wl = 65; wr = W - wl
-    L, R = table(doc, (wl, wr))
+    L, R, L2, R2 = table(doc, (wl, wr), rows=2)
     so = d("so", SO_TRONG)
     if so.strip().isdigit(): so = so.strip().zfill(2)
     ngay, thang = d("ngay", "   "), d("thang", "   ")
@@ -94,20 +96,20 @@ def tao(data, out):
     date = f"An Hòa, ngày {ngay} tháng {thang} năm {d('nam', '    ')}"
     if dang:
         first(L, "ĐẢNG BỘ XÃ AN HÒA"); para(L, "CHI BỘ CÔNG AN XÃ", b=True); para(L, "*")
-        para(L, f"Số {so}-{data['ky_hieu']}")
+        first(L2, f"Số {so}-{data['ky_hieu']}")
         first(R, "ĐẢNG CỘNG SẢN VIỆT NAM", size=15, b=True)
-        line(R, min(dai("ĐẢNG CỘNG SẢN VIỆT NAM", 15, True), wr), wr)
-        para(R, date, i=True)
-        if cv: para(L, d("trich_yeu"), size=12, i=True)
+        line(R, RONG_TIEU_DE_DANG * 15, wr)
+        first(R2, date, i=True)
+        if cv: para(L2, d("trich_yeu"), size=12, i=True)
     else:
         first(L, "CÔNG AN TỈNH GIA LAI", size=13); para(L, "CÔNG AN XÃ AN HÒA", size=13, b=True)
-        line(L, RONG_DON_VI * 13 * 0.4, wl, gap=6); para(L, f"Số: {so}/{data['ky_hieu']}", size=13)
+        line(L, RONG_DON_VI * 13 * 0.4, wl, gap=6); first(L2, f"Số: {so}/{data['ky_hieu']}", size=13)
         first(R, "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM", size=12 if wr < 100 else 13, b=True)
         nn = "Độc lập - Tự do - Hạnh phúc"
         co = 13 if wr < 100 else 14
         para(R, nn, size=co, b=True); line(R, RONG_TIEU_NGU * co, wr, gap=6)
-        para(R, date, i=True)
-        if cv: para(L, d("trich_yeu"), size=12).paragraph_format.space_before = Pt(6)
+        first(R2, date, i=True)
+        if cv: para(L2, d("trich_yeu"), size=12).paragraph_format.space_before = Pt(6)
 
     if not cv:
         para(doc, "").paragraph_format.space_after = Pt(0)

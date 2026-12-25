@@ -41,6 +41,8 @@
 - Số được đánh liên tục riêng cho từng tên loại **trong một nhiệm kỳ** (không đánh lại theo năm).
 - Phụ lục: đánh số Ả Rập; dưới tiêu đề phụ lục ghi "Kèm theo ... số ..., ngày ... của ...".
 
+- Địa danh, ngày tháng năm trình bày **ngang hàng** với số, ký hiệu văn bản (script dùng chung một hàng bảng).
+
 ## 3. Quy ước riêng của đơn vị (không phải yêu cầu của Hướng dẫn 05)
 - Mục La Mã dùng gạch nối: `I-`, `II-`, `III-`.
 - Trong câu chỉ ghi số phụ lục, chữ thường, không đậm; phụ lục đứng thành tiêu đề thì đậm cả dòng, nội dung xuống hàng.
