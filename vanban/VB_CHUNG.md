@@ -24,9 +24,9 @@
 
 | Thông số | Đảng (HD 05-HD/VPTW) | Hành chính (NĐ 30/2020) |
 | :-- | :-- | :-- |
-| Lề trên, dưới, trái, phải (mm) | 20, 20, 30, 15 | 20, 20, 30, 17 |
+| Lề trên, dưới, trái, phải (mm) | 20, 20, 30, 17 | 20, 20, 30, 17 |
 | Thụt đầu dòng | 10 mm | 10 mm |
-| Giãn dòng | Exactly 18pt | Single |
+| Giãn dòng | Single | Single |
 | Giãn đoạn | After 6pt | After 6pt |
 | Kết thúc nội dung | `.` | `./.` |
 

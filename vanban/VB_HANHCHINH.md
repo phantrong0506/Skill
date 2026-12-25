@@ -13,10 +13,10 @@
 | Thành phần | Trình bày | Cỡ, kiểu chữ |
 | :-- | :-- | :-- |
 | Quốc hiệu | Góc phải | 13, hoa, đậm |
-| Tiêu ngữ `Độc lập - Tự do - Hạnh phúc` | Đường kẻ liền dài bằng dòng chữ | 14, đậm |
+| Tiêu ngữ `Độc lập - Tự do - Hạnh phúc` | Đường kẻ liền dài **đúng bằng** dòng chữ, cách chữ phía trên 6pt | 14, đậm |
 | `CÔNG AN TỈNH GIA LAI` | Góc trái | 13, hoa, không đậm |
-| `CÔNG AN XÃ AN HÒA` | Đường kẻ liền bên dưới dài 1/3-1/2 dòng chữ (**không dùng Underline**) | 13, hoa, đậm |
-| Số, ký hiệu | `Số: 01/KH-CAX` | 13, đứng |
+| `CÔNG AN XÃ AN HÒA` | Đường kẻ liền bên dưới, cách chữ 6pt, dài 1/3-1/2 dòng chữ (**không dùng Underline**) | 13, hoa, đậm |
+| Số, ký hiệu | `Số: 01/KH-CAX`; chưa có số thì chừa 10 khoảng trắng: `Số:          /KH-CAX` | 13, đứng |
 | Địa danh, ngày | Dưới quốc hiệu, tiêu ngữ | 14, nghiêng |
 | Tên loại | Giữa trang | 14, hoa, đậm |
 | Trích yếu | Chữ thường; đường kẻ dài 1/3-1/2 dòng chữ | 14, đậm |

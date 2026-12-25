@@ -10,7 +10,10 @@ from docx.oxml.ns import qn
 from docx.shared import Mm, Pt
 
 FONT = "Times New Roman"
-CFG = {"dang": dict(le=(20, 20, 30, 15), exact=18, het="."),
+# Độ rộng chữ đậm Times New Roman (mm trên mỗi pt), đo bằng phông cùng kích thước Liberation Serif.
+RONG_TIEU_NGU, RONG_DON_VI = 4.3125, 3.7046
+SO_TRONG = "\u00a0" * 10
+CFG = {"dang": dict(le=(20, 20, 30, 17), exact=None, het="."),
        "hanhchinh": dict(le=(20, 20, 30, 17), exact=None, het="./.")}
 
 def para(c, text="", size=14, b=False, i=False, u=False, al=AL.CENTER, after=0, ind=0, exact=None, p=None):
@@ -27,15 +30,15 @@ def para(c, text="", size=14, b=False, i=False, u=False, al=AL.CENTER, after=0, 
 def add(p, text, size=14, b=False, i=False):
     r = p.add_run(text); r.font.size, r.bold, r.italic = Pt(size), b, i
 
-def line(c, width, total):
+def line(c, width, total, gap=4):
     """Đường kẻ liền, dài `width` mm, canh giữa trong vùng rộng `total` mm."""
     p = para(c)
     side = max((total - width) / 2, 0)
     f = p.paragraph_format
     f.left_indent = f.right_indent = Mm(side)
-    f.line_spacing_rule, f.line_spacing = LS.EXACTLY, Pt(4)
+    f.line_spacing_rule, f.line_spacing = LS.EXACTLY, Pt(gap)
     bdr = OxmlElement("w:pBdr"); top = OxmlElement("w:bottom")
-    for k, v in (("val", "single"), ("sz", "6"), ("space", "1"), ("color", "000000")):
+    for k, v in (("val", "single"), ("sz", "6"), ("space", "0"), ("color", "000000")):
         top.set(qn("w:" + k), v)
     bdr.append(top); p._p.get_or_add_pPr().insert(0, bdr)
 
@@ -83,7 +86,7 @@ def tao(data, out):
 
     wl = 65; wr = W - wl
     L, R = table(doc, (wl, wr))
-    so = d("so", "    ")
+    so = d("so", SO_TRONG)
     if so.strip().isdigit(): so = so.strip().zfill(2)
     ngay, thang = d("ngay", "   "), d("thang", "   ")
     if ngay.strip().isdigit(): ngay = ngay.zfill(2)
@@ -98,10 +101,11 @@ def tao(data, out):
         if cv: para(L, d("trich_yeu"), size=12, i=True)
     else:
         first(L, "CÔNG AN TỈNH GIA LAI", size=13); para(L, "CÔNG AN XÃ AN HÒA", size=13, b=True)
-        line(L, 22, wl); para(L, f"Số: {so}/{data['ky_hieu']}", size=13)
+        line(L, RONG_DON_VI * 13 * 0.4, wl, gap=6); para(L, f"Số: {so}/{data['ky_hieu']}", size=13)
         first(R, "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM", size=12 if wr < 100 else 13, b=True)
         nn = "Độc lập - Tự do - Hạnh phúc"
-        para(R, nn, size=13 if wr < 100 else 14, b=True); line(R, dai(nn, 13, False), wr)
+        co = 13 if wr < 100 else 14
+        para(R, nn, size=co, b=True); line(R, RONG_TIEU_NGU * co, wr, gap=6)
         para(R, date, i=True)
         if cv: para(L, d("trich_yeu"), size=12).paragraph_format.space_before = Pt(6)
 
@@ -172,8 +176,8 @@ def kiemtra(path, loai):
             ok = (10,) if loai == "dang" else (10, 13)
             if f.first_line_indent is None or mm(f.first_line_indent) not in ok: loi.append(f"Thụt đầu dòng sai: {t}")
             if f.space_after is None or f.space_after < Pt(6): loi.append(f"Giãn đoạn dưới 6pt: {t}")
-            if loai == "dang" and not (f.line_spacing_rule == LS.EXACTLY and Pt(18) <= f.line_spacing <= Pt(22)):
-                loi.append(f"Giãn dòng không phải Exactly 18-22pt: {t}")
+            if loai == "dang" and f.line_spacing != 1.0:
+                loi.append(f"Giãn dòng không phải Single: {t}")
     cells = [p.text for t in doc.tables for r in t.rows for c in r.cells for p in c.paragraphs]
     text = "\n".join(cells + [p.text for p in doc.paragraphs])
     need = ["ĐẢNG CỘNG SẢN VIỆT NAM", "*", "Nơi nhận:"] if loai == "dang" else \

@@ -21,7 +21,7 @@
 | Tên loại | Giữa trang | 15, hoa, đậm |
 | Trích yếu | Dưới tên loại; dưới có `-----` | 14, **chữ thường**, đậm |
 | Trích yếu công văn | Dưới số, ký hiệu; bắt đầu "về..." | 12, nghiêng |
-| Nội dung | Đều hai bên, thụt 10 mm, Exactly 18-22pt, giãn đoạn từ 6pt | 14-15 |
+| Nội dung | Đều hai bên, thụt 10 mm, Single, giãn đoạn từ 6pt | 14-15 |
 | Quyền hạn `T/M CHI BỘ` | Góc phải | 14, hoa, đậm |
 | Chức vụ `PHÓ BÍ THƯ` | Dưới quyền hạn | 14, hoa, **không đậm** |
 | Họ tên | Dưới chữ ký | 14, đậm |
@@ -29,7 +29,8 @@
 | `Nơi nhận:` | Góc trái; gạch chân | 14, đứng, không đậm |
 | Danh sách nơi nhận | Cuối mỗi dòng `;`, dòng lưu kết thúc `.` | 12, đứng |
 
-- Lề: trên 20, dưới 20, trái 30, phải 15 mm (in 2 mặt, mặt sau đảo trái phải).
+- Lề: trên 20, dưới 20, trái 30, phải 17 mm (in 2 mặt, mặt sau đảo trái phải).
+- Lề phải 17 mm và giãn dòng Single là **quy ước của đơn vị**. Hướng dẫn 05-HD/VPTW quy định lề phải 15 mm, giãn dòng Exactly 18-22pt.
 - Căn cứ (nếu có): mỗi căn cứ một dòng, đầu dòng `-`, cuối `;`, căn cứ cuối `.`; chữ đứng.
 - Công văn, tờ trình: dòng đầu nơi nhận là `- Như trên;`.
 - Nơi nhận mặc định:
@@ -45,4 +46,4 @@
 - Trong câu chỉ ghi số phụ lục, chữ thường, không đậm; phụ lục đứng thành tiêu đề thì đậm cả dòng, nội dung xuống hàng.
 
 ## 4. Kiểm tra sau khi xuất
-Lề phải 15 mm; thụt 10 mm; Exactly 18pt; tiêu đề cỡ 15 có đường kẻ; dấu `*`; `-----`; nơi nhận dùng `;` và `.`; không có quân hàm ở khối ký.
+Lề phải 17 mm; thụt 10 mm; Single; tiêu đề cỡ 15 có đường kẻ; dấu `*`; `-----`; nơi nhận dùng `;` và `.`; không có quân hàm ở khối ký.
