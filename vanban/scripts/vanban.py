@@ -95,7 +95,7 @@ def tao(data, out):
     if thang.strip() in ("1", "2"): thang = "0" + thang
     date = f"An Hòa, ngày {ngay} tháng {thang} năm {d('nam', '    ')}"
     if dang:
-        first(L, "ĐẢNG BỘ XÃ AN HÒA"); para(L, "CHI BỘ CÔNG AN XÃ", b=True); para(L, "*")
+        first(L, "ĐẢNG BỘ XÃ AN HÒA"); para(L, "CHI BỘ CÔNG AN", b=True); para(L, "*")
         first(L2, f"Số {so}-{data['ky_hieu']}")
         first(R, "ĐẢNG CỘNG SẢN VIỆT NAM", size=15, b=True)
         line(R, RONG_TIEU_DE_DANG * 15, wr)

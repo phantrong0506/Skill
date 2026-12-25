@@ -11,8 +11,10 @@
 
 ## 1. Rà soát trước khi làm
 - Đọc văn bản cấp trên (`Cần thực hiện`) và mẫu (`File tham khảo`).
-- Nếu thiếu thông tin: gửi danh sách tiếng Việt, đánh số, chia **Bắt buộc** / **Tùy chọn** (ghi rõ giá trị mặc định). Chờ bổ sung rồi mới làm. Đủ thông tin thì làm luôn.
-- Không bịa số liệu, tên người, số văn bản, ngày tháng. Chỗ thiếu ghi `[CẦN BỔ SUNG: ...]`.
+- **Hỏi trước, làm sau:** thiếu số liệu, thiếu nội dung, hoặc số liệu chưa chính xác, mâu thuẫn thì **hỏi trực tiếp người dùng và chờ trả lời**, chưa soạn, chưa xuất file. Câu hỏi đánh số, nêu rõ chỗ thiếu hoặc chỗ lệch.
+- **Tuyệt đối không bịa**, không tự ước lượng, làm tròn hay suy diễn số liệu, tên người, số văn bản, ngày tháng.
+- Người dùng đồng ý làm khi **không có số liệu**: diễn đạt **chung chung**, không nêu con số, không để ô `[CẦN BỔ SUNG]`. Không viết thành nhận định khẳng định kết quả (tăng, giảm, đạt, vượt) khi không có căn cứ.
+- Đủ và khớp thông tin thì làm luôn. Số, ngày ban hành chưa có thì để trống.
 - Số liệu chỉ lấy từ `File tham khảo` hoặc do người dùng cung cấp, ghi rõ mốc chốt số liệu.
 
 ## 2. Nhân sự lãnh đạo / cấp ủy dùng chung
@@ -40,10 +42,10 @@
   - **Tiêu đề / Mục lục đứng rời thành một dòng riêng** (ví dụ: `I- MỤC ĐÍCH, YÊU CẦU`, `1. Tổ chức quán triệt...`): **In đậm cả dòng**.
   - **Đoạn văn bản nội dung gắn liền ngay sau số mục lục** (ví dụ: **`1.`** `Thống nhất nhận thức...`): **Chỉ in đậm phần số mục lục (`1.`, `2.`, `3.`)**, toàn bộ phần nội dung phía sau trình bày chữ đứng, **không in đậm**.
   - **Phần `Kính gửi:`** (nếu có): **không in đậm**. Kiểu chữ theo tệp riêng (Đảng: chữ "Kính gửi:" in nghiêng; hành chính: đứng).
-- **Đối với việc xây dựng kế hoạch:** Trong phần **Tổ chức thực hiện**, bắt buộc phải **phân chia nhiệm vụ cụ thể cho từng Tổ** chuyên môn phù hợp với chức năng, nhiệm vụ và yêu cầu của kế hoạch.
+- **Phân công trong kế hoạch:** văn bản hành chính phân công theo Tổ chuyên môn (`VB_HANHCHINH.md`); văn bản Đảng phân công theo chức danh trong Chi bộ (`VB_DANG.md`).
 ## 4. Xuất file và báo kết quả
 - Xuất `.docx` vào `Cần thực hiện`. Đặt tên theo nội dung văn bản, viết tiếng Việt **không dấu**, dùng khoảng trắng để ngăn cách, **không dùng ký tự `-`, `_`**.
 - Không ghi đè file gốc. File đang mở trong Word thì báo người dùng đóng, không tự tắt Word.
 - Tạo file bằng `vanban/scripts/vanban.py tao`, sau đó chạy `vanban.py kiemtra`. Nền tảng không chạy được mã thì tự đối chiếu danh mục kiểm tra ở tệp riêng và nói rõ là chưa kiểm tra bằng máy.
 - Mở xem lại file: ngắt trang, khối ký không đứng một mình ở trang mới, không có dòng cuối chỉ 1 từ.
-- Báo kết quả bằng tiếng Việt: thể thức đã áp dụng, file đã tạo, các ô `[CẦN BỔ SUNG]` còn lại, những điểm lệch so với yêu cầu cấp trên.
+- Báo kết quả bằng tiếng Việt: thể thức đã áp dụng, file đã tạo, các phần đã nêu chung chung do chưa có số liệu, những điểm lệch so với yêu cầu cấp trên.

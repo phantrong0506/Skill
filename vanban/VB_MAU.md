@@ -4,7 +4,7 @@
 > Mục La Mã: văn bản Đảng `I-`, hành chính `I.`.
 
 ## Kế hoạch
-Mở đầu (căn cứ) → I Mục đích, yêu cầu → II Nội dung, chỉ tiêu, biện pháp → III Thời gian, lực lượng, kinh phí → IV Tổ chức thực hiện (từng Tổ, thời hạn, đầu mối báo cáo).
+Mở đầu (căn cứ) → I Mục đích, yêu cầu → II Nội dung, chỉ tiêu, biện pháp → III Thời gian, lực lượng, kinh phí → IV Tổ chức thực hiện (hành chính: từng Tổ chuyên môn; Đảng: Bí thư, Phó Bí thư, đảng viên; thời hạn, đầu mối báo cáo).
 
 ## Báo cáo
 Mở đầu (mốc số liệu) → I Đặc điểm tình hình → II Kết quả thực hiện → III Đánh giá (ưu điểm, hạn chế, nguyên nhân) → IV Phương hướng, nhiệm vụ → Đề xuất, kiến nghị.
