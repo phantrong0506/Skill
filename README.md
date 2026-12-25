@@ -4,7 +4,7 @@
 
 ## 1. Quy tắc bảo mật & Nguyên tắc cốt lõi (Áp dụng cho mọi tác vụ)
 - **Bảo mật dữ liệu (Ưu tiên cao nhất):** Tuyệt đối không đưa văn bản mật, tài liệu nội bộ, số liệu nhạy cảm hoặc thông tin cá nhân của công dân lên nền tảng công cộng. Không chia sẻ dữ liệu ra ngoài khi chưa được sự đồng ý rõ ràng của người dùng.
-- **Trung thực tuyệt đối với dữ liệu:** Không tự ý làm tròn, suy diễn hay bịa đặt số liệu, tên người, số văn bản, ngày tháng. Nếu thiếu thông tin đầu vào, phải liệt kê danh sách các mục còn thiếu (phân rõ **Bắt buộc** / **Tùy chọn**) để hỏi lại trước khi thực hiện, hoặc đánh dấu `[CẦN BỔ SUNG: ...]` tại vị trí khuyết.
+- **Trung thực tuyệt đối với dữ liệu:** Không tự ý làm tròn, suy diễn hay bịa đặt số liệu, tên người, số văn bản, ngày tháng. Thiếu hoặc chưa chính xác thì hỏi trực tiếp người dùng trước khi thực hiện; người dùng đồng ý làm khi không có số liệu thì nêu chung chung.
 - **Tự động điều hướng & Kết hợp Skill:** Căn cứ vào yêu cầu của người dùng, tự động chọn đúng tệp Skill trong bảng dưới đây. Nếu nhiệm vụ liên quan đến nhiều mảng công việc, phải đọc và áp dụng đồng thời các tệp Skill tương ứng. *(Riêng với nhóm **Văn bản**, luôn đọc và áp dụng kèm `vanban/VB_CHUNG.md`)*
 
 ---
@@ -15,7 +15,7 @@
 | :--- | :--- | :--- | :--- |
 | **Văn bản** | **Quy tắc chung Văn bản (Nền tảng bắt buộc)**<br>Bảo mật, rà soát, nhân sự chung, khổ giấy A4, Times New Roman, thông số phân biệt Đảng và hành chính, chống từ đơn, in đậm chung, xuất `.docx` không dấu, không `-`, `_` | `vanban/VB_CHUNG.md` | https://raw.githubusercontent.com/phantrong0506/Skill/main/vanban/VB_CHUNG.md |
 | **Văn bản** | **Văn bản Hành chính (NĐ 30/2020/NĐ-CP)**<br>Kế hoạch, báo cáo, công văn Công an xã An Hòa *(Áp dụng kèm `VB_CHUNG.md`)* | `vanban/VB_HANHCHINH.md` | https://raw.githubusercontent.com/phantrong0506/Skill/main/vanban/VB_HANHCHINH.md |
-| **Văn bản** | **Văn bản Đảng (Hướng dẫn 05-HD/VPTW, ngày 27/5/2026)**<br>Nghị quyết, báo cáo, kế hoạch, tờ trình Chi bộ Công an xã *(Áp dụng kèm `VB_CHUNG.md`)* | `vanban/VB_DANG.md` | https://raw.githubusercontent.com/phantrong0506/Skill/main/vanban/VB_DANG.md |
+| **Văn bản** | **Văn bản Đảng (Hướng dẫn 05-HD/VPTW, ngày 27/5/2026)**<br>Nghị quyết, báo cáo, kế hoạch, tờ trình Chi bộ Công an *(Áp dụng kèm `VB_CHUNG.md`)* | `vanban/VB_DANG.md` | https://raw.githubusercontent.com/phantrong0506/Skill/main/vanban/VB_DANG.md |
 | **Văn bản** | **Mẫu bố cục** từng loại văn bản | `vanban/VB_MAU.md` | https://raw.githubusercontent.com/phantrong0506/Skill/main/vanban/VB_MAU.md |
 | **Văn bản** | **Viết hoa, chữ viết tắt** | `vanban/VB_VIETHOA_VIETTAT.md` | https://raw.githubusercontent.com/phantrong0506/Skill/main/vanban/VB_VIETHOA_VIETTAT.md |
 | **Số liệu** | **Tổng hợp & Đối chiếu số liệu định kỳ**<br>Thống kê chỉ tiêu tuần, tháng, quý, năm; kiểm tra tính khớp đúng giữa các bảng biểu | `BAOCAO_SOLIEU.md` | https://raw.githubusercontent.com/phantrong0506/Skill/main/BAOCAO_SOLIEU.md |
